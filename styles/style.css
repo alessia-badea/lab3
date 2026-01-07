@@ -1,0 +1,138 @@
+/* Exercise 9: Visual polish - title and color scheme */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fef6f0 0%, #e8d5f2 25%, #d4e8f7 50%, #f5e6d3 75%, #ffd9e8 100%);
+    min-height: 100vh;
+    color: #6b5b95;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #6b5b95;
+    margin-bottom: 20px;
+}
+
+/* Exercise 3: Center game board with flexbox */
+#game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#board {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.row {
+    display: flex;
+    gap: 5px;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #d4c5e2;
+    border-radius: 5px;
+    background-color: #fff;
+    font-size: 40px;
+    padding: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b5b95;
+    /* Exercise 9: Box shadows for depth */
+    box-shadow: 0 2px 4px rgba(107, 91, 149, 0.1);
+    /* Exercise 7: CSS transitions */
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* Exercise 7: Animation effects */
+.green {
+    background-color: #b8e6b8;
+    color: #2d5f2d;
+    animation: flip 0.5s ease;
+}
+
+.yellow {
+    background-color: #fff4b8;
+    color: #8b7500;
+    animation: flip 0.5s ease;
+}
+
+.red {
+    background-color: #ffb8c6;
+    color: #8b2e3f;
+    animation: flip 0.5s ease;
+}
+
+@keyframes flip {
+    0% {
+        transform: rotateX(0);
+    }
+    50% {
+        transform: rotateX(90deg);
+    }
+    100% {
+        transform: rotateX(0);
+    }
+}
+
+/* Exercise 3: Input container spacing */
+#input-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Exercise 3 & 9: Style input and buttons */
+#guessInput {
+    padding: 10px 15px;
+    font-size: 18px;
+    border: 2px solid #d4c5e2;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #6b5b95;
+    text-transform: uppercase;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #b8a9d4;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Exercise 9: Hover and focus states */
+button:hover {
+    background-color: #a594c7;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#guessInput:focus {
+    outline: none;
+    border-color: #b8a9d4;
+}
+
+#newGameButton {
+    background-color: #f4c2a9;
+    margin-top: 10px;
+}
+
+#newGameButton:hover {
+    background-color: #f0b094;
+}
